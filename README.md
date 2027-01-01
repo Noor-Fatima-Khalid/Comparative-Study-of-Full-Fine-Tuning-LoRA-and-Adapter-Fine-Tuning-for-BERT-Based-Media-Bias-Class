@@ -1,3 +1,1 @@
-# Full FT, LoRA and Adapter FT for Media Bias Detection
-
-Fine-tuned `bert-base-uncased` with LoRA (Low-Rank Adaptation) on the [BABE dataset](https://huggingface.co/datasets/mediabiasgroup/BABE) for binary classification of biased vs. neutral news sentences.
+Comparison of full fine-tuning, LoRA and bottleneck adapters on bert-base-uncased for media bias classification on BABE. Validation macro F1: full 82.69%, adapters 80.06%, LoRA 77.61%.
